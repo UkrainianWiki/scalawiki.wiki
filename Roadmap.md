@@ -8,6 +8,6 @@ Dates are most probably optimistic  :)
 Later time (maybe approx 6 month per feature): 
 * generic statistics backend
 * Web and JavaFX UI
-* web API
+* http API
 * other programming languages API: Java, Python (via py4j), Ruby (jruby), JavaScript (Nashorn and Scala.js), R
 * better MediaWiki markup support (luaj, sweble/parsoid/parboiled?)
