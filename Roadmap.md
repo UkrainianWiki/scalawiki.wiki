@@ -6,6 +6,7 @@ Dates are most probably optimistic  :)
 * 0.8: Start generic statistics backend  (February-March 2015) 
 
 Later time (maybe approx 6 month per feature): 
+* generic statistics backend
 * Web and JavaFX UI
 * web API
 * other programming languages API: Java, Python (via py4j), Ruby (jruby), JavaScript (Nashorn and Scala.js), R
