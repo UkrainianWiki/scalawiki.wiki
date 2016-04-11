@@ -6,7 +6,7 @@ JVM can be either JRE (Java Runtime Environment) or JDK (Java Development Kit). 
 
 ScalaWiki requires at least Java version 1.8.
 
-You can download JDK [from Oracle](www.oracle.com/technetwork/java/javase/downloads/) or install it via your operating system package manager.
+You can download JDK [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/) or install it via your operating system package manager.
 
 On Ubuntu or Debian you can install Oracle JDK via [this PPA] (https://launchpad.net/~webupd8team/+archive/ubuntu/java)  with the following script
 
