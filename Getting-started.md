@@ -2,7 +2,7 @@ ScalaWiki is implemented mostly in [Scala programming language](http://www.scala
 Scala is compiled into Java bytecode and runs on [Java Virtual Machine](https://en.wikipedia.org/wiki/Java_virtual_machine) (JVM). 
 
 ### Install JDK  
-JVM can be either JRE (Java Runtime Environment) or JDK (Java Development Kit). To run Java bytecode on JVM you need only JRE. JDK is needed to compile Java code (small part of Java code is present in ScalaWiki). JDK can be installed with Java library sources, which can be useful when you do development and what to look ar library classes.
+JVM can be either JRE (Java Runtime Environment) or JDK (Java Development Kit). To run Java bytecode on JVM you need only JRE. JDK is needed to compile Java code (small part of Java code is present in ScalaWiki). JDK can be installed with Java library sources, which can be useful when you do development and whant to look at library classes.
 
 ScalaWiki requires at least Java version 1.8.
 
