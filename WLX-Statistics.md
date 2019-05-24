@@ -10,3 +10,6 @@ Bot gathers WLE/WLM data and creates the following reports:
 * [Special nominations statistics](https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Monuments_2014_in_Ukraine/Special_nominations_statistics) - Statistics about specific types of objects (libraries, Armenian, Greek or Crimean Tatars architecture, castles an fortresses, wooden architecture etc.) showing number of such objects pictures, number of images, image authors, and gallery with grouping by region ([example](https://commons.wikimedia.org/wiki/Commons:Images_from_Wiki_Loves_Monuments_2014_in_Ukraine_special_nomination_%D0%91%D1%96%D0%B1%D0%BB%D1%96%D0%BE%D1%82%D0%B5%D0%BA%D0%B8))
 * [Images with bad ids](https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Monuments_2014_in_Ukraine/Images_with_bad_ids) - Gallery if images with wrong or absent pictured object Id grouped by author
 * [Images with less than specified number of megapixels](https://commons.wikimedia.org/wiki/Commons:Wiki_Loves_Earth_2015_in_Ukraine/Less_than_2Mp) - Gallery if images with resolution less than specified number of megapixels grouped by author
+
+Running:
+sbt "runMain org.scalawiki.wlx.stat.Statistics -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery"
