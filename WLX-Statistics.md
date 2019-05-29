@@ -3,7 +3,7 @@
 Requirements: 
 * Java 8. Check your current Java version with the command  java -version. 
 You can download Java 8 Development Kit from [AdoptOpenJDK](https://adoptopenjdk.net/) if you don't have Java 8 installed 
-* Set environment variables SCALAWIKI_LOGIN and SCALAWIKI_PASSWORD.
+* Set environment variables SCALAWIKI_LOGIN and SCALAWIKI_PASSWORD. Bot will not be able to save pages if these are not set. Bot accounts have higher limits and can download more information at once.
 
 set SCALAWIKI_LOGIN=_you wiki account login_
 
