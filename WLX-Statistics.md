@@ -19,7 +19,7 @@ Java by default uses a limited amount of memory (maximum heap size), wich is usu
 sbt "runMain org.scalawiki.wlx.stat.Statistics -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery"
 
 # Description
-[Main source file](https://github.com/intracer/scalawiki/blob/master/scalawiki-wlx/src/main/scala/org/scalawiki/wlx/stat/Statistics.scala):\
+[Main source file](https://github.com/intracer/scalawiki/blob/master/scalawiki-wlx/src/main/scala/org/scalawiki/wlx/stat/Statistics.scala)
 
 Bot gathers WLE/WLM data and creates the following reports:
 
