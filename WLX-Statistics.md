@@ -13,6 +13,8 @@ java -jar [scalawiki-wlx-0.6.0.jar](https://github.com/intracer/scalawiki/releas
 
 Bot automatically caches responses into files with extentsion *.wiki. Delete them to refetch the data.
 
+Java by default uses a limited amount of memory (maximum heap size), wich is usually either 1/4 of system memory size or 1GB whichever amount is bigger. If bot does not have enough memory maximum heap size can be increased with a -Xmx flag. For example to give java 2GB of RAM add -Xmx2g option to the command line
+
 ## Running from sbt:
 sbt "runMain org.scalawiki.wlx.stat.Statistics -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery"
 
