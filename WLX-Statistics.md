@@ -1,10 +1,12 @@
 # Running
 ## Running jar file:
+Requirement: Java 8 
+Check your current Java version with the command  java -version. 
+You can download Java 8 Development Kit  from [AdoptOpenJDK](https://adoptopenjdk.net/) if you don't have Java 8 installed 
 
 java -jar [scalawiki-wlx-0.6.0.jar](https://github.com/intracer/scalawiki/releases/download/0.6.0/scalawiki-wlx-0.6.0.jar) -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery
 
 ## Running from sbt:
-
 sbt "runMain org.scalawiki.wlx.stat.Statistics -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery"
 
 # Description
