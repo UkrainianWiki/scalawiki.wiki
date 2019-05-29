@@ -6,7 +6,7 @@ sbt "runMain org.scalawiki.wlx.stat.Statistics -campaign wle-ua -year=2019 -sy=2
 
 Running jar file:
 
-java -jar scalawiki-wlx-0.6.0.jar -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery
+java -jar [scalawiki-wlx-0.6.0.jar](https://github.com/intracer/scalawiki/releases/download/0.6.0/scalawiki-wlx-0.6.0.jar) -campaign wle-ua -year=2019 -sy=2013 -new-object-rating 10 -new-author-object-rating 2 -authors-stat -regional-stat -gallery
 
 Bot gathers WLE/WLM data and creates the following reports:
 
