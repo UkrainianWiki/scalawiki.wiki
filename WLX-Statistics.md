@@ -1,5 +1,5 @@
 # Running
-## Running jar file:
+## Running jar file from OS command line:
 Requirements: 
 * Java 8. Check your current Java version with the command  java -version. 
 You can download Java 8 Development Kit from [AdoptOpenJDK](https://adoptopenjdk.net/) if you don't have Java 8 installed 
